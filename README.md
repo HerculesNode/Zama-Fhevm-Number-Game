@@ -26,7 +26,7 @@ Buradaki işlemler Zama Fhevm kullanımını örneklendirmektedir.
 
 ---
 
-## 📦 Kurulum
+## Kurulum
 
 ```bash
 mkdir zama
