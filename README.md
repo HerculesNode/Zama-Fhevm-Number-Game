@@ -255,7 +255,7 @@ export default function NumberGuess() {
     }
   };
 
-  // Event listener - ABI'deki event isimlerini kullan
+  
   useEffect(() => {
     if (!contract || !account) return;
 
